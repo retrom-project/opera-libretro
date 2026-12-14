@@ -8,3 +8,4 @@
 /libs/
 *.a
 .vscode/pro-deployer.json
+.retrom-build/
